@@ -199,3 +199,7 @@ GitHub documentation:
 <a href="https://github.com/namruthahari/Sample-Git-Repo/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=namruthahari/Sample-Git-Repo" />
 </a>
+## Changes by Shenaz
+- Added a note for collaboration practice.
+## Update by Shenaz
+Practicing Pull Request workflow.
